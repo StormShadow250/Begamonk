@@ -105962,7 +105962,7 @@ F8(a,b){return this.aBY(a,b)},
 aBY(a,b){var s=0,r=A.A(t.nA),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c
 var $async$F8=A.w(function(a0,a1){if(a0===1){o.push(a1)
 s=p}while(true)switch(s){case 0:h=t.N
-g=A.a_(["Content-Type","application/json","x-goog-api-key","AIzaSyAtKBs-tRVZZp4I42owbsnPg59kKX1Snjc"],h,h)
+g=A.a_(["Content-Type","application/json","x-goog-api-key","AIzaSyB130VYGTSF05BIyezU-YC1LN-aPC-CzkY"],h,h)
 f=A.a_(["parts",A.a([A.a_(["text","You are a healthcare assistant, your name is Erika, your job is to ask for relevant information like symptoms from a patient. Don't list out duplicate symptoms in the symptoms array. Probe the patient to extract details of further symptoms, ask the user if they are satisfied, if yes just say that their problems have been referred to a doctor and someone will reach out soon."],h,h)],t.m0)],h,t.xW)
 e=n.e
 d=A.a6(e).h("a7<1,C<d,c?>>")
